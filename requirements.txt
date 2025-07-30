@@ -4,3 +4,5 @@ tensorflow
 scikit-learn
 matplotlib
 torch
+flask
+flask_sqlalchemy
