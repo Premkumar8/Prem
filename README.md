@@ -18,6 +18,13 @@ PyTorch that classifies synthetic electrocardiogram (ECG) signals into
 multiple emotional categories.                                                    |
 | **knapsack_optimizer** | Demonstrates a classic dynamic programming solution to the
 0/1 knapsack problem and shows how to recover the list of selected items.         |
+| **admin_panel** | A lightweight Flask/SQLite CRM admin panel that lets you add,
+edit and remove customer records through a web interface.                        |
+
+In addition to the source code, there is a set of polished HTML pages in
+the `webpages/` folder.  These pages provide a friendly overview of each
+project with decorative images, summaries, instructions and links back to
+the code.
 
 ## How to Use
 
