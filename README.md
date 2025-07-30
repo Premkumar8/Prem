@@ -20,6 +20,7 @@ multiple emotional categories.                                                  
 0/1 knapsack problem and shows how to recover the list of selected items.         |
 | **admin_panel** | A lightweight Flask/SQLite CRM admin panel that lets you add,
 edit and remove customer records through a web interface.                        |
+| **eagle_group_site** | A static website for Eagle Group IT Solutions rebuilt from an existing B12 site, with sections for about, services, products and contact. |
 
 In addition to the source code, there is a set of polished HTML pages in
 the `webpages/` folder.  These pages provide a friendly overview of each
