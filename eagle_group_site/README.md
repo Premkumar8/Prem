@@ -17,6 +17,28 @@ uses Font Awesome for the service icons.
   Enterprise Systems Manager, Predictive Analytics Suite, and Cloud Service & Solutions.
 * **Contact section** with a simple form (client‑side only) and business
   hours.
+* **Explore Projects section** highlighting four exemplar projects from
+  your portfolio: energy forecasting, emotion recognition, knapsack
+  optimisation and a CRM admin panel.  Each card links to an
+  individual project page outlining the purpose and business value of
+  the solution.
+
+### Interactive demos
+
+For added engagement, the site also includes a set of interactive
+demos under the `demos/` directory.  These lightweight pages
+illustrate the core concepts behind each project without exposing
+source code:
+
+* `energy_forecasting_demo.html` uses Chart.js to plot a synthetic time
+  series and its machine‑learning forecast.
+* `emotion_recognition_demo.html` displays simulated ECG traces and
+  cycles through predicted emotions.
+* `knapsack_optimizer_demo.html` lets you choose a weight capacity and
+  highlights which items maximise value using a simple
+  dynamic‑programming algorithm.
+* `crm_admin_panel_demo.html` offers a CRUD interface for managing
+  customer records directly in the browser.
 * **Responsive layout** that adapts to desktop and mobile screens.
 
 ## How to Use

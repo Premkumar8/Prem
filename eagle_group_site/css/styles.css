@@ -39,10 +39,21 @@ body {
 }
 
 .navbar .logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
   font-weight: 700;
   font-size: 1.25rem;
   text-decoration: none;
   color: #fff;
+}
+
+/* Logo image styling */
+.logo-img {
+  height: 36px;
+  width: 36px;
+  object-fit: contain;
+  margin-right: 0.25rem;
 }
 
 .nav-links {
